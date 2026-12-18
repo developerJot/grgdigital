@@ -1,0 +1,608 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GRG Digital | Smart Automation, Real Results</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+
+    <link rel="stylesheet" href="./assets/style.css">
+</head>
+
+<body>
+
+    <!-- ================= 1) STYLE: HEADER ================= -->
+
+
+    <!-- ================= 2) HTML: HEADER ================= -->
+    <header class="site-header" id="siteHeader">
+        <div class="container">
+            <nav class="navbar navbar-expand-lg">
+                <a class="navbar-brand" href="index.html"><img src="./assets/logo.jpg" alt="GRG Digital logo"
+                        class="logo-img"></a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav"
+                    aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation"><i
+                        class="fa-solid fa-bars"></i></button>
+                <div class="collapse navbar-collapse" id="mainNav">
+                    <ul class="navbar-nav mx-auto align-items-lg-center">
+                        <li class="nav-item"><a class="nav-link active" href="index.html">Home Page</a></li>
+                        <li class="nav-item"><a class="nav-link" href="about.html">About Us</a></li>
+                        <li class="nav-item"><a class="nav-link" href="services.html">Services</a></li>
+                        <li class="nav-item"><a class="nav-link" href="projects.html">Projects</a></li>
+                        <!-- <li class="nav-item"><a class="nav-link" href="printing.html">Printing</a></li>
+                        <li class="nav-item"><a class="nav-link" href="robotics.html">Robotics</a></li> -->
+                        <li class="nav-item"><a class="nav-link" href="blog.html">Blog</a></li>
+                    </ul>
+                    <a href="contact.html" class="btn btn-quote">Get a Quote <i
+                            class="fa-solid fa-arrow-right ms-1"></i></a>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+
+
+
+
+
+
+
+    <section class="hero" id="home">
+        <div class="hero-3d" id="hero3d">
+            <div class="shape orb orb-purple s1" data-depth="40">
+                <div class="shape-inner"></div>
+            </div>
+            <div class="shape orb orb-pink s2" data-depth="70">
+                <div class="shape-inner"></div>
+            </div>
+            <div class="shape orb orb-turq s3" data-depth="30">
+                <div class="shape-inner"></div>
+            </div>
+            <div class="shape ring s4" data-depth="55">
+                <div class="shape-inner"></div>
+            </div>
+        </div>
+
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6 col-md-8">
+                    <div class="hero-badge"><span></span> Web Development · Branding · AI</div>
+                    <h1>More Than Just a <span class="accent">Digital</span> Marketing Agency</h1>
+                    <p>At GRG Digital, we don’t just deliver a product — we become your digital growth partner. From
+                        branding and AI integration to marketing and SEO, we help you succeed in the ever-changing
+                        digital world.</p>
+                    <div class="d-flex flex-wrap align-items-center gap-3">
+                        <a href="services.html" class="btn btn-main">Get Our Services <i
+                                class="fa-solid fa-arrow-right ms-2"></i></a>
+                        <a href="https://www.youtube.com/watch?v=Cn4G2lZ_g2I" target="_blank" rel="noopener"
+                            class="btn-intro"><span class="play"><i class="fa-solid fa-play"></i></span> Watch Intro</a>
+                    </div>
+                </div>
+                <!-- LOGO SLOT 1 -->
+                <div class="col-lg-6 d-flex justify-content-center justify-content-lg-end mt-5 mt-lg-0">
+                    <div class="hero-logo-slot" data-logo-slot></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+
+
+
+
+
+
+
+    <section class="trust">
+        <div class="container">
+            <div class="trust-row">
+                <span><i class="fa-solid fa-star"></i>450+ reviews</span>
+                <span class="sep"></span>
+                <span><i class="fa-solid fa-handshake"></i>1k+ Brands Trust Us</span>
+                <span class="sep"></span>
+                <span><i class="fa-solid fa-trophy"></i>The Best Solution</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Trust strip has no script of its own -->
+
+
+
+
+
+
+
+
+
+
+
+    <section class="about" id="about">
+        <div class="container">
+            <div class="row align-items-center g-5">
+                <!-- LOGO SLOT 2 -->
+                <div class="col-12 col-lg-5 d-flex justify-content-center">
+                    <div class="about-logo-slot" data-logo-slot></div>
+                </div>
+
+                <div class="col-12 col-lg-7">
+                    <div class="reveal-3d">
+                        <span class="sec-tag">About Company</span>
+                        <h2>Building Brands with Custom Websites &amp; Digital Marketing</h2>
+                        <p class="about-text">At GRG Digital, we go beyond building websites — we craft custom digital
+                            solutions designed to help your business grow. From website and app development to reliable
+                            support and maintenance, our team ensures your online presence is built to last.</p>
+                        <p class="about-text mb-2">Our growth is driven by two pillars:</p>
+                        <ul class="about-points">
+                            <li><i class="fa-solid fa-circle-check"></i><span><b>Expertise</b> – a skilled team
+                                    dedicated to innovative, client-focused solutions.</span></li>
+                            <li><i class="fa-solid fa-circle-check"></i><span><b>Quality</b> – delivering results that
+                                    meet your business goals and exceed expectations.</span></li>
+                        </ul>
+                        <p class="about-text">Every project is designed with your success in mind. To make sure your
+                            website not only looks professional but also generates leads and drives growth, we integrate
+                            SEO and digital marketing strategies that maximize visibility and impact.</p>
+                        <p class="about-text">With GRG Digital, you gain more than just a website — you gain a long-term
+                            partner committed to your success.</p>
+                        <div class="mb-3">
+                            <span class="about-chip tilt-3d"><i class="fa-solid fa-magnifying-glass-dollar"></i><b>Paid
+                                    search marketing</b></span>
+                            <span class="about-chip tilt-3d"><i class="fa-solid fa-magnifying-glass-chart"></i><b>Search
+                                    engine optimization</b></span>
+                        </div>
+                        <a href="contact.html" class="btn btn-main">Explore More <i
+                                class="fa-solid fa-arrow-right ms-2"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= 3) SCRIPT: ABOUT ================= -->
+
+
+
+
+
+
+
+
+
+
+
+
+    <section class="services" id="services">
+        <div class="container">
+            <div class="row align-items-center g-4 mb-5">
+                <div class="col-12 col-lg-8">
+                    <div class="reveal-3d">
+                        <span class="sec-tag">Our Services</span>
+                        <h2>We Provide the Professional Services</h2>
+                        <p class="lead-text">AI, automation, design and development under one roof, built around your
+                            business goals.</p>
+                        <a href="services.html" class="btn-outline-main">View All Services <i
+                                class="fa-solid fa-arrow-right ms-1"></i></a>
+                    </div>
+                </div>
+                <!-- LOGO SLOT 3 -->
+                <div class="col-12 col-lg-4 d-flex justify-content-center justify-content-lg-end">
+                    <div class="services-logo-slot" data-logo-slot></div>
+                </div>
+            </div>
+
+            <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-3 g-4">
+                <div class="col reveal-3d">
+                    <div class="service-card">
+                        <div class="s-icon"><i class="fa-solid fa-robot"></i></div>
+                        <h3>Automated AI Chatbots</h3><a href="services.html" class="s-more">Read More <i
+                                class="fa-solid fa-arrow-right ms-1"></i></a>
+                    </div>
+                </div>
+                <div class="col reveal-3d" style="transition-delay:.08s">
+                    <div class="service-card">
+                        <div class="s-icon"><i class="fa-solid fa-vr-cardboard"></i></div>
+                        <h3>Virtual Reality</h3><a href="services.html" class="s-more">Read More <i
+                                class="fa-solid fa-arrow-right ms-1"></i></a>
+                    </div>
+                </div>
+                <div class="col reveal-3d" style="transition-delay:.16s">
+                    <div class="service-card">
+                        <div class="s-icon"><i class="fa-solid fa-brain"></i></div>
+                        <h3>Machine Learning</h3><a href="services.html" class="s-more">Read More <i
+                                class="fa-solid fa-arrow-right ms-1"></i></a>
+                    </div>
+                </div>
+                <div class="col reveal-3d">
+                    <div class="service-card">
+                        <div class="s-icon"><i class="fa-solid fa-microchip"></i></div>
+                        <h3>Internet of Things</h3><a href="services.html" class="s-more">Read More <i
+                                class="fa-solid fa-arrow-right ms-1"></i></a>
+                    </div>
+                </div>
+                <div class="col reveal-3d" style="transition-delay:.08s">
+                    <div class="service-card">
+                        <div class="s-icon"><i class="fa-brands fa-wordpress"></i></div>
+                        <h3>WordPress</h3><a href="services.html" class="s-more">Read More <i
+                                class="fa-solid fa-arrow-right ms-1"></i></a>
+                    </div>
+                </div>
+                <div class="col reveal-3d" style="transition-delay:.16s">
+                    <div class="service-card">
+                        <div class="s-icon"><i class="fa-solid fa-palette"></i></div>
+                        <h3>Graphics Designing</h3><a href="services.html" class="s-more">Read More <i
+                                class="fa-solid fa-arrow-right ms-1"></i></a>
+                    </div>
+                </div>
+                <div class="col reveal-3d">
+                    <div class="service-card">
+                        <div class="s-icon"><i class="fa-solid fa-chart-line"></i></div>
+                        <h3>Data Science and AI</h3><a href="services.html" class="s-more">Read More <i
+                                class="fa-solid fa-arrow-right ms-1"></i></a>
+                    </div>
+                </div>
+                <div class="col reveal-3d" style="transition-delay:.08s">
+                    <div class="service-card">
+                        <div class="s-icon"><i class="fa-solid fa-magnifying-glass-chart"></i></div>
+                        <h3>SEO</h3><a href="services.html" class="s-more">Read More <i
+                                class="fa-solid fa-arrow-right ms-1"></i></a>
+                    </div>
+                </div>
+                <div class="col reveal-3d" style="transition-delay:.16s">
+                    <div class="service-card">
+                        <div class="s-icon"><i class="fa-solid fa-laptop-code"></i></div>
+                        <h3>Web / App Development</h3><a href="services.html" class="s-more">Read More <i
+                                class="fa-solid fa-arrow-right ms-1"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services has no script of its own: the reveal is handled by the shared script at the bottom -->
+
+
+
+
+
+
+
+
+
+
+
+    <section class="pricing text-center" id="pricing">
+        <div class="container">
+            <div class="reveal-3d">
+                <span class="sec-tag">Our Features</span>
+                <h2>Let’s Make Something Awesome Together</h2>
+                <p class="feat-text">At GRG Digital, we work sideways with you to design, develop, and support a
+                    functional website that meets your business goal. Our core services include design, development,
+                    marketing, and image building. We pride ourselves as a customer-centric agency.</p>
+                <a href="contact.html" class="btn btn-main mb-5">Explore More <i
+                        class="fa-solid fa-arrow-right ms-2"></i></a>
+            </div>
+
+            <div class="reveal-3d">
+                <span class="sec-tag">Our Pricing Plan</span>
+                <h2>Our Awesome Pricing Plan</h2>
+                <div class="price-switch" id="priceSwitch">
+                    <button type="button" class="on" data-plan="monthly">Monthly</button>
+                    <button type="button" data-plan="yearly">Yearly</button>
+                </div>
+                <span class="save-badge">Save 25%</span>
+            </div>
+
+            <!-- MONTHLY -->
+            <div class="row g-4 justify-content-center plan-group" id="monthly">
+                <div class="col-12 col-md-6 col-lg-5">
+                    <div class="plan">
+                        <h4>Premium Plans</h4>
+                        <div class="price">$99 <small>/ Month</small></div>
+                        <ul>
+                            <li><i class="fa-solid fa-check"></i>100 GB SSD Storage</li>
+                            <li><i class="fa-solid fa-check"></i>Weekly Backups</li>
+                            <li><i class="fa-solid fa-check"></i>Unlimited Free SSL</li>
+                            <li><i class="fa-solid fa-check"></i>24/7 system Monitoring</li>
+                            <li><i class="fa-solid fa-check"></i>Free Domain ($9.99 value)</li>
+                            <li><i class="fa-solid fa-check"></i>Dedicated IP Address</li>
+                            <li><i class="fa-solid fa-check"></i>20+ Payment Methods</li>
+                        </ul>
+                        <a href="contact.html" class="btn-plan">Get Started Now</a>
+                    </div>
+                </div>
+                <div class="col-12 col-md-6 col-lg-5">
+                    <div class="plan best">
+                        <h4>Extended Plan</h4>
+                        <div class="price">$199 <small>/ Month</small></div>
+                        <ul>
+                            <li><i class="fa-solid fa-check"></i>100 GB SSD Storage</li>
+                            <li><i class="fa-solid fa-check"></i>Weekly Backups</li>
+                            <li><i class="fa-solid fa-check"></i>Unlimited Free SSL</li>
+                            <li><i class="fa-solid fa-check"></i>24/7 system Monitoring</li>
+                            <li><i class="fa-solid fa-check"></i>Free Domain ($9.99 value)</li>
+                            <li><i class="fa-solid fa-check"></i>Dedicated IP Address</li>
+                            <li><i class="fa-solid fa-check"></i>20+ Payment Methods</li>
+                        </ul>
+                        <a href="contact.html" class="btn-plan">Get Started Now</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- YEARLY -->
+            <div class="row g-4 justify-content-center plan-group" id="yearly" style="display:none">
+                <div class="col-12 col-md-6 col-lg-5">
+                    <div class="plan">
+                        <h4>Premium Plans</h4>
+                        <div class="price">$120 <small>/ Yearly</small></div>
+                        <ul>
+                            <li><i class="fa-solid fa-check"></i>100 GB SSD Storage</li>
+                            <li><i class="fa-solid fa-check"></i>Weekly Backups</li>
+                            <li><i class="fa-solid fa-check"></i>Unlimited Free SSL</li>
+                            <li><i class="fa-solid fa-check"></i>24/7 system Monitoring</li>
+                            <li><i class="fa-solid fa-check"></i>Free Domain ($9.99 value)</li>
+                            <li><i class="fa-solid fa-check"></i>Dedicated IP Address</li>
+                            <li><i class="fa-solid fa-check"></i>20+ Payment Methods</li>
+                        </ul>
+                        <a href="contact.html" class="btn-plan">Get Started Now</a>
+                    </div>
+                </div>
+                <div class="col-12 col-md-6 col-lg-5">
+                    <div class="plan best">
+                        <h4>Extended Plan</h4>
+                        <div class="price">$299 <small>/ Yearly</small></div>
+                        <ul>
+                            <li><i class="fa-solid fa-check"></i>100 GB SSD Storage</li>
+                            <li><i class="fa-solid fa-check"></i>Weekly Backups</li>
+                            <li><i class="fa-solid fa-check"></i>Unlimited Free SSL</li>
+                            <li><i class="fa-solid fa-check"></i>24/7 system Monitoring</li>
+                            <li><i class="fa-solid fa-check"></i>Free Domain ($9.99 value)</li>
+                            <li><i class="fa-solid fa-check"></i>Dedicated IP Address</li>
+                            <li><i class="fa-solid fa-check"></i>20+ Payment Methods</li>
+                        </ul>
+                        <a href="contact.html" class="btn-plan">Get Started Now</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+
+
+
+
+
+    <section class="reviews" id="reviews">
+        <div class="container">
+            <div class="row g-4 align-items-stretch">
+                <div class="col-12 col-lg-4">
+                    <div class="reveal-3d">
+                        <span class="sec-tag">Testimonials</span>
+                        <h2>What Our Amazing Clients Say</h2>
+                        <p class="rev-intro">Our strength relies on our team, the true foundation of our success. At GRG
+                            Digital, our talented UX designers, UI designers, software engineers, and copywriters work
+                            together with one goal: to highlight your brand and deliver impactful results.</p>
+                        <div class="rev-stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                class="fa-solid fa-star"></i></div>
+                        <div class="rev-count">450+ reviews</div>
+                    </div>
+                </div>
+                <div class="col-12 col-md-6 col-lg-4 reveal-3d">
+                    <div class="review-card">
+                        <i class="fa-solid fa-quote-left quote"></i>
+                        <p>We’ve been ordering our marketing flyers and brochures from this company for over a year, and
+                            the quality is always top-notch. The prints are vibrant, durable, and delivered on time
+                            every single time. Highly recommended for anyone who wants professional printing services
+                            without any hassle.</p>
+                        <h5>Esther Howard</h5>
+                    </div>
+                </div>
+                <div class="col-12 col-md-6 col-lg-4 reveal-3d" style="transition-delay:.1s">
+                    <div class="review-card">
+                        <i class="fa-solid fa-quote-left quote"></i>
+                        <p>I ordered custom invitations and greeting cards for a big corporate event, and they turned
+                            out absolutely perfect. The colors were stunning, the finish was high-quality, and the team
+                            helped me choose the best design options. I’ll definitely be using their services again for
+                            future events.</p>
+                        <h5>Courtney Henry</h5>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reviews has no script of its own: the reveal is handled by the shared script at the bottom -->
+
+
+
+
+
+
+
+
+
+
+
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="contact-box">
+                <div class="row align-items-center g-4">
+                    <div class="col-12 col-lg-6">
+                        <div class="reveal-3d">
+                            <span class="sec-tag" style="color:var(--yellow)">Contact Us</span>
+                            <h2>How Can We Help You Today?</h2>
+                            <p class="c-sub">Tell us about your project and we will get back to you with a plan and a
+                                quote.</p>
+
+                            <form class="contact-form" action="#" method="post">
+                                <input type="text" class="form-control" placeholder="Your name" required>
+                                <input type="email" class="form-control" placeholder="Your email" required>
+                                <select class="form-select" required>
+                                    <option value="" selected disabled>What do you need?</option>
+                                    <option>Web Development</option>
+                                    <option>App Development</option>
+                                    <option>Digital Marketing</option>
+                                    <option>AI Implementation</option>
+                                    <option>Robotics</option>
+                                    <option>Printing</option>
+                                    <option>Others</option>
+                                </select>
+                                <textarea class="form-control" rows="3"
+                                    placeholder="Tell us a little about your project"></textarea>
+                                <button type="submit" class="btn-cta">Submit Now <i
+                                        class="fa-solid fa-arrow-right ms-1"></i></button>
+                            </form>
+                        </div>
+                    </div>
+
+                    <div class="col-12 col-lg-6 d-flex flex-column align-items-center align-items-lg-end">
+                        <!-- LOGO SLOT 4 -->
+                        <div class="contact-logo-slot" data-logo-slot></div>
+                        <ul class="c-info">
+                            <li><i class="fa-solid fa-location-dot"></i> <span>1242 Stanley St, Montreal, QC H3B 2S7,
+                                    Canada</span></li>
+                            <li><i class="fa-solid fa-phone"></i> <a href="tel:+15148388867">+1 (514) 838-8867</a></li>
+                            <li><i class="fa-solid fa-envelope"></i> <a
+                                    href="mailto:goldenrocksgroup@gmail.com">goldenrocksgroup@gmail.com</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact has no script of its own: the reveal is handled by the shared script at the bottom -->
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <!-- ================= 2) HTML: FOOTER ================= -->
+    <footer class="site-footer">
+        <div class="container">
+            <div class="row g-4 g-lg-5">
+                <div class="col-12 col-lg-4 col-md-6">
+                    <a href="index.html"><img src="./assets/logo.jpg" alt="GRG Digital logo" class="footer-logo"></a>
+                    <p class="footer-about">We innovate with cutting-edge Robotics and Artificial Intelligence
+                        solutions, creating smart, automated systems that make industries more efficient, reliable, and
+                        future-ready.</p>
+                    <ul class="footer-social">
+                        <li><a href="https://instagram.com/grgdigital" target="_blank" rel="noopener"
+                                aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a></li>
+                        <li><a href="https://www.linkedin.com/in/grg-digital-b8862b148" target="_blank" rel="noopener"
+                                aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a></li>
+                        <li><a href="https://www.tiktok.com/@grgdigital" target="_blank" rel="noopener"
+                                aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a></li>
+                        <li><a href="https://share.google/bpZ1VNuUdoApdXh8u" target="_blank" rel="noopener"
+                                aria-label="Google"><i class="fa-brands fa-google"></i></a></li>
+                    </ul>
+                </div>
+
+                <div class="col-lg-2 col-md-6 col-6">
+                    <h5>Quick Links</h5>
+                    <ul class="footer-links">
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="services.html">Our Services</a></li>
+                        <li><a href="blog.html">Latest Blog</a></li>
+                        <li><a href="#">FAQ’s</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-lg-3 col-md-6 col-6">
+                    <h5>Contact Us</h5>
+                    <ul class="footer-contact">
+                        <li><i class="fa-solid fa-phone"></i> <a href="tel:+15148388867">+1 (514) 838-8867</a></li>
+                        <li><i class="fa-solid fa-envelope"></i> <a
+                                href="mailto:goldenrocksgroup@gmail.com">goldenrocksgroup@gmail.com</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-12 col-lg-3 col-md-6">
+                    <h5>Subscribe Our Newsletters</h5>
+                    <p class="mb-0" style="font-size:14.5px">Stay connected with cutting edge IT.</p>
+                    <form class="news-form" action="#" method="post">
+                        <input type="email" placeholder="Enter Your Email" required>
+                        <button type="submit">Send</button>
+                    </form>
+                </div>
+            </div>
+
+            <div class="footer-bottom d-flex flex-column flex-md-row justify-content-between align-items-center gap-2">
+                <span>&copy; <span id="year">2026</span> GRG Digital. All Rights Reserved.</span>
+                <div>
+                    <a href="#">Terms &amp; Condition</a>
+                    <a href="privacy-policy.html">Privacy Policy</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <!-- ================= 1) STYLE: FLOATING 3D LOGO (same animation, logo on both sides) ================= -->
+
+
+    <!-- ================= 2) HTML: FLOATING 3D LOGO ================= -->
+    <div class="fly-logo" id="flyLogo">
+        <div class="fly-float">
+            <div class="fly-tilt" id="flyTilt">
+                <div class="fly-face fly-front"><img src="./assets/logo.jpg" alt="GRG Digital logo"></div>
+                <div class="fly-layer purple"></div>
+                <div class="fly-layer pink"></div>
+                <div class="fly-face fly-back"><img src="./assets/logo.jpg" alt=""></div>
+            </div>
+        </div>
+    </div>
+
+    <script src="./assets/script.js"></script>
+
+</body>
+
+</html>

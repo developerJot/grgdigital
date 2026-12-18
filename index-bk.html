@@ -1,0 +1,1355 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GRG Digital | Innovative Digital Solutions</title>
+
+    <!-- Bootstrap, Font Awesome, Google Font -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <style>
+        /* ---------- Color palette (6 colors from the palette image) ---------- */
+        :root {
+            --teal: #062B31;
+            /* Deep Teal   - headings, dark buttons, footer */
+            --white: #F6F3ED;
+            /* Warm White  - page background, cards, light text */
+            --purple: #7844C5;
+            /* Purple      - main brand / links / highlights */
+            --pink: #ED439B;
+            /* Pink        - hover, active line, energy accents */
+            --turquoise: #25B9BC;
+            /* Turquoise   - section tags, icons */
+            --yellow: #FFD36A;
+            /* Warm Yellow - small highlights (stars, icons on dark) */
+
+            /* two shades made from the palette above (no new colors) */
+            --soft: color-mix(in srgb, var(--turquoise) 9%, var(--white));
+            --text: color-mix(in srgb, var(--teal) 78%, var(--white));
+        }
+
+        html {
+            -webkit-text-size-adjust: 100%;
+        }
+
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            color: var(--text);
+            background: var(--white);
+            overflow-x: hidden;
+        }
+
+        img {
+            max-width: 100%;
+        }
+
+        /* ---------- HEADER ---------- */
+        .site-header {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            z-index: 1030;
+            padding: 18px 0;
+            background: transparent;
+            transition: background .3s ease, padding .3s ease, box-shadow .3s ease;
+        }
+
+        .site-header.scrolled {
+            background: var(--white);
+            padding: 10px 0;
+            box-shadow: 0 4px 24px color-mix(in srgb, var(--teal) 10%, transparent);
+        }
+
+        .site-header .navbar {
+            padding: 0;
+        }
+
+        .logo-img {
+            height: 60px;
+            width: auto;
+        }
+
+        .site-header .nav-link {
+            color: var(--teal);
+            font-weight: 600;
+            font-size: 15px;
+            padding: 8px 16px !important;
+            position: relative;
+        }
+
+        .site-header .nav-link:hover,
+        .site-header .nav-link.active {
+            color: var(--purple);
+        }
+
+        .site-header .nav-link.active::after {
+            content: "";
+            position: absolute;
+            left: 16px;
+            right: 16px;
+            bottom: 0;
+            height: 2px;
+            background: var(--pink);
+            border-radius: 2px;
+        }
+
+        .dropdown-toggle::after {
+            display: none;
+        }
+
+        .dropdown-toggle .fa-chevron-down {
+            font-size: 10px;
+            margin-left: 4px;
+            transition: transform .2s ease;
+        }
+
+        .dropdown.open .fa-chevron-down {
+            transform: rotate(180deg);
+        }
+
+        .dropdown-menu {
+            border: 0;
+            border-radius: 14px;
+            padding: 10px;
+            margin-top: 0px;
+            min-width: 230px;
+            background: var(--white);
+            box-shadow: 0 16px 40px color-mix(in srgb, var(--teal) 16%, transparent);
+        }
+
+        .dropdown-item {
+            border-radius: 8px;
+            padding: 10px 14px;
+            font-weight: 500;
+            color: var(--teal);
+        }
+
+        .dropdown-item i {
+            width: 22px;
+            color: var(--turquoise);
+        }
+
+        .dropdown-item:hover {
+            background: var(--soft);
+            color: var(--purple);
+        }
+
+        .btn-quote {
+            background: var(--teal);
+            color: var(--white);
+            font-weight: 600;
+            font-size: 14px;
+            padding: 10px 22px;
+            border-radius: 50px;
+            border: 2px solid var(--teal);
+            transition: .25s;
+        }
+
+        .btn-quote:hover {
+            background: var(--purple);
+            border-color: var(--purple);
+            color: var(--white);
+        }
+
+        .navbar-toggler {
+            border: 0;
+            box-shadow: none !important;
+            color: var(--teal);
+            font-size: 22px;
+            padding: 4px 8px;
+        }
+
+        /* ---------- HERO (separate section) ---------- */
+        .hero {
+            position: relative;
+            min-height: 100vh;
+            min-height: 100svh;
+            display: flex;
+            align-items: center;
+            padding: 130px 0 80px;
+            /* paste your own banner image at images/hero-bg.jpg */
+            background: var(--soft) url("./assets/img/banner-image.png") center / cover no-repeat;
+            width: 100%;
+        }
+
+        .hero-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background: var(--white);
+            color: var(--teal);
+            font-size: 13px;
+            font-weight: 600;
+            padding: 7px 16px;
+            border-radius: 50px;
+            box-shadow: 0 4px 14px color-mix(in srgb, var(--teal) 10%, transparent);
+            margin-bottom: 22px;
+        }
+
+        .hero-badge span {
+            width: 8px;
+            height: 8px;
+            border-radius: 50%;
+            background: var(--pink);
+            flex-shrink: 0;
+        }
+
+        .hero h1 {
+            color: var(--teal);
+            font-weight: 800;
+            font-size: clamp(2rem, 4.6vw, 3.6rem);
+            line-height: 1.15;
+            margin-bottom: 20px;
+        }
+
+        .hero h1 .accent {
+            color: var(--purple);
+        }
+
+        .hero p {
+            font-size: 17px;
+            line-height: 1.7;
+            max-width: 480px;
+            margin-bottom: 32px;
+        }
+
+        .btn-main {
+            background: var(--teal);
+            color: var(--white);
+            font-weight: 600;
+            padding: 13px 28px;
+            border-radius: 50px;
+            border: 2px solid var(--teal);
+            transition: .25s;
+        }
+
+        .btn-main:hover {
+            background: var(--purple);
+            border-color: var(--purple);
+            color: var(--white);
+        }
+
+        .btn-intro {
+            display: inline-flex;
+            align-items: center;
+            gap: 12px;
+            color: var(--teal);
+            font-weight: 600;
+            text-decoration: none;
+            padding: 6px 8px 6px 6px;
+        }
+
+        .btn-intro .play {
+            width: 44px;
+            height: 44px;
+            border-radius: 50%;
+            border: 2px solid var(--teal);
+            background: var(--white);
+            display: grid;
+            place-items: center;
+            font-size: 13px;
+            transition: .25s;
+        }
+
+        .btn-intro:hover {
+            color: var(--pink);
+        }
+
+        .btn-intro:hover .play {
+            background: var(--pink);
+            border-color: var(--pink);
+            color: var(--white);
+        }
+
+        /* ---------- RESPONSIVE: HEADER + HERO ---------- */
+
+        /* Tablet + mobile (menu becomes a toggle) */
+        @media (max-width: 991.98px) {
+            .site-header .navbar-collapse {
+                background: var(--white);
+                border-radius: 16px;
+                margin-top: 12px;
+                padding: 14px;
+                box-shadow: 0 16px 40px color-mix(in srgb, var(--teal) 16%, transparent);
+                /* long menu never goes off-screen, it scrolls */
+                max-height: calc(100vh - 90px);
+                max-height: calc(100svh - 90px);
+                overflow-y: auto;
+            }
+
+            .site-header .nav-link.active::after {
+                display: none;
+            }
+
+            .site-header .nav-link {
+                padding: 10px 12px !important;
+            }
+
+            .dropdown-menu {
+                box-shadow: none;
+                background: var(--soft);
+                margin-top: 4px;
+                min-width: 0;
+            }
+
+            .btn-quote {
+                display: block;
+                text-align: center;
+                margin-top: 10px;
+            }
+
+            .hero {
+                padding: 120px 0 70px;
+            }
+        }
+
+        /* Mobile */
+        @media (max-width: 767.98px) {
+            .hero {
+                min-height: auto;
+                padding: 110px 0 60px;
+                text-align: left;
+            }
+
+            /* soft warm-white wash so text stays readable over the image */
+            .hero::before {
+                content: "";
+                position: absolute;
+                inset: 0;
+                background: linear-gradient(90deg, color-mix(in srgb, var(--white) 90%, transparent), color-mix(in srgb, var(--white) 45%, transparent));
+            }
+
+            .hero .container {
+                position: relative;
+            }
+
+            .hero p {
+                font-size: 15.5px;
+                max-width: 100%;
+                margin-bottom: 26px;
+            }
+        }
+
+        @media (max-width: 575.98px) {
+            .logo-img {
+                height: 36px;
+            }
+
+            .hero-badge {
+                font-size: 12px;
+                padding: 6px 14px;
+            }
+
+            .hero .btn-main {
+                padding: 12px 22px;
+                font-size: 14.5px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- ================= HEADER ================= -->
+    <header class="site-header" id="siteHeader">
+        <div class="container">
+            <nav class="navbar navbar-expand-lg">
+                <!-- Put your logo at images/logo.png -->
+                <a class="navbar-brand" href="index.html">
+                    <img src="./assets/logo.jpg" alt="GRG Digital logo" class="logo-img">
+                </a>
+
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav"
+                    aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+
+                <div class="collapse navbar-collapse" id="mainNav">
+                    <ul class="navbar-nav mx-auto align-items-lg-center">
+                        <li class="nav-item">
+                            <a class="nav-link active" href="index.html">Home</a>
+                        </li>
+
+                        <li class="nav-item dropdown" id="servicesDrop">
+                            <a class="nav-link dropdown-toggle" href="#" role="button">
+                                Services <i class="fa-solid fa-chevron-down"></i>
+                            </a>
+                            <ul class="dropdown-menu">
+                                <li><a class="dropdown-item" href="web-design.html"><i
+                                            class="fa-solid fa-laptop-code"></i> Web Design</a></li>
+                                <li><a class="dropdown-item" href="digital-marketing.html"><i
+                                            class="fa-solid fa-bullhorn"></i> Digital Marketing</a></li>
+                                <li><a class="dropdown-item" href="seo.html"><i
+                                            class="fa-solid fa-magnifying-glass-chart"></i> SEO</a></li>
+                                <li><a class="dropdown-item" href="branding.html"><i class="fa-solid fa-pen-nib"></i>
+                                        Branding</a></li>
+                            </ul>
+                        </li>
+
+                        <li class="nav-item"><a class="nav-link" href="our-work.html">Our Work</a></li>
+                        <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                        <li class="nav-item"><a class="nav-link" href="blog.html">Blog</a></li>
+                        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                    </ul>
+
+                    <a href="contact.html" class="btn btn-quote">Get a Quote <i
+                            class="fa-solid fa-arrow-right ms-1"></i></a>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- ================= HERO ================= -->
+    <section class="hero" id="home">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-6 col-md-8">
+                    <div class="hero-badge"><span></span> Your Digital Growth Partner</div>
+
+                    <h1>Innovative Digital Solutions for a <span class="accent">Smarter</span> Tomorrow</h1>
+
+                    <p>We craft modern websites, powerful marketing strategies and smart digital solutions to help
+                        your business grow in the digital world.</p>
+
+                    <div class="d-flex flex-wrap align-items-center gap-3">
+                        <a href="services.html" class="btn btn-main">Explore Services <i
+                                class="fa-solid fa-arrow-right ms-2"></i></a>
+                        <a href="#" class="btn-intro">
+                            <span class="play"><i class="fa-solid fa-play"></i></span> Watch Intro
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <!-- ================= 1) STYLE: SERVICES ================= -->
+    <style>
+        /* ---------- SERVICES SECTION ---------- */
+        .services {
+            padding: 90px 0;
+            background: var(--soft);
+            overflow: hidden;
+        }
+
+        .sec-tag {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            color: var(--purple);
+            font-size: 13px;
+            font-weight: 600;
+            margin-bottom: 14px;
+        }
+
+        .sec-tag::before {
+            content: "";
+            width: 34px;
+            height: 2px;
+            background: var(--turquoise);
+        }
+
+        .services h2 {
+            color: var(--teal);
+            font-weight: 800;
+            font-size: clamp(1.75rem, 3.4vw, 2.8rem);
+            line-height: 1.15;
+            margin-bottom: 16px;
+        }
+
+        .services .lead-text {
+            font-size: 16px;
+            line-height: 1.7;
+            max-width: 520px;
+            margin-bottom: 28px;
+        }
+
+        .btn-outline-main {
+            display: inline-block;
+            color: var(--teal);
+            font-weight: 600;
+            font-size: 14px;
+            padding: 11px 26px;
+            border-radius: 50px;
+            border: 2px solid var(--purple);
+            background: var(--white);
+            text-decoration: none;
+            transition: .25s;
+        }
+
+        .btn-outline-main:hover {
+            background: var(--purple);
+            color: var(--white);
+        }
+
+        /* ---------- CARD ---------- */
+        .service-card {
+            position: relative;
+            height: 100%;
+            background: var(--white);
+            border-radius: 24px;
+            padding: 30px 22px 24px;
+            border: 1px solid color-mix(in srgb, var(--purple) 10%, transparent);
+            box-shadow: 0 10px 30px color-mix(in srgb, var(--teal) 8%, transparent);
+            display: flex;
+            flex-direction: column;
+            overflow: hidden;
+            transition: transform .35s ease, box-shadow .35s ease, border-color .35s ease;
+        }
+
+        /* animated bottom accent line */
+        .service-card::after {
+            content: "";
+            position: absolute;
+            left: 0;
+            bottom: 0;
+            height: 4px;
+            width: 0;
+            background: linear-gradient(90deg, var(--purple), var(--pink));
+            transition: width .4s ease;
+        }
+
+        /* big faint icon in the corner */
+        .service-card .bg-icon {
+            position: absolute;
+            right: -14px;
+            top: -14px;
+            font-size: 110px;
+            color: var(--purple);
+            opacity: .05;
+            transform: rotate(-12deg);
+            transition: opacity .35s ease, transform .35s ease;
+            pointer-events: none;
+        }
+
+        .service-card:hover {
+            transform: translateY(-8px);
+            border-color: color-mix(in srgb, var(--purple) 30%, transparent);
+            box-shadow: 0 22px 48px color-mix(in srgb, var(--purple) 22%, transparent);
+        }
+
+        .service-card:hover::after {
+            width: 100%;
+        }
+
+        .service-card:hover .bg-icon {
+            opacity: .1;
+            transform: rotate(0deg) scale(1.08);
+        }
+
+        /* icon tile */
+        .service-card .s-icon {
+            position: relative;
+            width: 64px;
+            height: 64px;
+            border-radius: 18px;
+            background: var(--soft);
+            color: var(--purple);
+            display: grid;
+            place-items: center;
+            font-size: 26px;
+            margin-bottom: 22px;
+            box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--purple) 15%, transparent);
+            transition: background .35s ease, color .35s ease, transform .35s ease;
+        }
+
+        .service-card:hover .s-icon {
+            background: linear-gradient(135deg, var(--purple), var(--pink));
+            color: var(--white);
+            transform: rotate(-6deg) scale(1.05);
+        }
+
+        .service-card h3 {
+            position: relative;
+            color: var(--teal);
+            font-size: 17px;
+            font-weight: 700;
+            line-height: 1.35;
+            margin-bottom: 10px;
+        }
+
+        .service-card p {
+            position: relative;
+            font-size: 13.5px;
+            line-height: 1.65;
+            margin-bottom: 22px;
+        }
+
+        /* arrow button */
+        .service-card .s-arrow {
+            position: relative;
+            margin-top: auto;
+            width: 38px;
+            height: 38px;
+            border-radius: 50%;
+            background: var(--soft);
+            color: var(--teal);
+            display: grid;
+            place-items: center;
+            font-size: 13px;
+            text-decoration: none;
+            transition: background .3s ease, color .3s ease, transform .3s ease;
+        }
+
+        .service-card:hover .s-arrow {
+            background: var(--turquoise);
+            color: var(--teal);
+            transform: translateX(6px);
+        }
+
+        /* ---------- RESPONSIVE: SERVICES ---------- */
+
+        /* Only on very wide screens the text sits beside the 5 cards */
+        @media (min-width: 1400px) {
+            .services .lead-text {
+                max-width: 330px;
+            }
+        }
+
+        @media (max-width: 991.98px) {
+            .services {
+                padding: 60px 0;
+            }
+        }
+
+        @media (max-width: 575.98px) {
+            .services {
+                padding: 50px 0;
+            }
+
+            .service-card {
+                padding: 24px 20px 20px;
+            }
+
+            .service-card .s-icon {
+                width: 56px;
+                height: 56px;
+                font-size: 22px;
+                margin-bottom: 16px;
+            }
+
+            /* on phones keep the cards compact: icon + text side by side feel */
+            .service-card p {
+                margin-bottom: 16px;
+            }
+
+            /* no "hover lift" stuck on touch screens */
+            .service-card:hover {
+                transform: none;
+            }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+
+            .service-card,
+            .service-card *,
+            .service-card::after {
+                transition: none !important;
+            }
+        }
+    </style>
+
+
+    <!-- ================= 2) HTML: SERVICES ================= -->
+    <section class="services" id="services">
+        <div class="container">
+            <div class="row align-items-center g-4 g-xxl-5">
+
+                <!-- Left text (stacks above the cards below 1400px) -->
+                <div class="col-12 col-xxl-3">
+                    <span class="sec-tag">Our Services</span>
+                    <h2>What We Offer</h2>
+                    <p class="lead-text">Comprehensive digital services tailored to your business needs.</p>
+                    <a href="services.html" class="btn-outline-main">View All Services <i
+                            class="fa-solid fa-arrow-right ms-1"></i></a>
+                </div>
+
+                <!-- Cards: 1 col phone, 2 col tablet, 3 col laptop, 5 col wide screens -->
+                <div class="col-12 col-xxl-9">
+                    <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-3 row-cols-xxl-5 g-3 justify-content-center">
+
+                        <!-- Card 1 -->
+                        <div class="col">
+                            <div class="service-card">
+                                <i class="fa-solid fa-code bg-icon"></i>
+                                <div class="s-icon"><i class="fa-solid fa-code"></i></div>
+                                <h3>Web Development</h3>
+                                <p>Modern, scalable and high-performance websites.</p>
+                                <a href="web-design.html" class="s-arrow" aria-label="Web Development"><i
+                                        class="fa-solid fa-arrow-right"></i></a>
+                            </div>
+                        </div>
+
+                        <!-- Card 2 -->
+                        <div class="col">
+                            <div class="service-card">
+                                <i class="fa-solid fa-mobile-screen-button bg-icon"></i>
+                                <div class="s-icon"><i class="fa-solid fa-mobile-screen-button"></i></div>
+                                <h3>Mobile App Development</h3>
+                                <p>Build powerful apps for iOS &amp; Android.</p>
+                                <a href="mobile-app.html" class="s-arrow" aria-label="Mobile App Development"><i
+                                        class="fa-solid fa-arrow-right"></i></a>
+                            </div>
+                        </div>
+
+                        <!-- Card 3 -->
+                        <div class="col">
+                            <div class="service-card">
+                                <i class="fa-solid fa-magnifying-glass-chart bg-icon"></i>
+                                <div class="s-icon"><i class="fa-solid fa-magnifying-glass-chart"></i></div>
+                                <h3>SEO Services</h3>
+                                <p>Rank higher and get more customers.</p>
+                                <a href="seo.html" class="s-arrow" aria-label="SEO Services"><i
+                                        class="fa-solid fa-arrow-right"></i></a>
+                            </div>
+                        </div>
+
+                        <!-- Card 4 -->
+                        <div class="col">
+                            <div class="service-card">
+                                <i class="fa-solid fa-bullhorn bg-icon"></i>
+                                <div class="s-icon"><i class="fa-solid fa-bullhorn"></i></div>
+                                <h3>Digital Marketing</h3>
+                                <p>Grow your brand with result-driven strategies.</p>
+                                <a href="digital-marketing.html" class="s-arrow" aria-label="Digital Marketing"><i
+                                        class="fa-solid fa-arrow-right"></i></a>
+                            </div>
+                        </div>
+
+                        <!-- Card 5 -->
+                        <div class="col">
+                            <div class="service-card">
+                                <i class="fa-solid fa-palette bg-icon"></i>
+                                <div class="s-icon"><i class="fa-solid fa-palette"></i></div>
+                                <h3>Branding &amp; Design</h3>
+                                <p>Stand out with creative designs.</p>
+                                <a href="branding.html" class="s-arrow" aria-label="Branding and Design"><i
+                                        class="fa-solid fa-arrow-right"></i></a>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <!-- ================= 1) STYLE: ABOUT ================= -->
+    <style>
+        /* ---------- ABOUT SECTION ---------- */
+        .about {
+            padding: 90px 0;
+            background: var(--white);
+            overflow: hidden;
+        }
+
+        .about h2 {
+            color: var(--teal);
+            font-weight: 800;
+            font-size: clamp(1.7rem, 2.8vw, 2.4rem);
+            line-height: 1.2;
+            margin-bottom: 16px;
+        }
+
+        .about .about-text {
+            font-size: 15.5px;
+            line-height: 1.75;
+            margin-bottom: 28px;
+        }
+
+        /* ---------- LEFT: image + stat cards (separate, no overlap) ---------- */
+        .about-left {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+        }
+
+        .about-left .about-img-left {
+            flex: 0 0 55%;
+            max-width: 55%;
+            height: auto;
+            display: block;
+            object-fit: contain;
+            mix-blend-mode: multiply;
+            /* remove this line if your image has a transparent background */
+        }
+
+        .stat-list {
+            flex: 1 1 0;
+            min-width: 0;
+            display: grid;
+            gap: 16px;
+        }
+
+        .stat-card {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            background: var(--white);
+            border-radius: 16px;
+            padding: 14px 16px;
+            border: 1px solid color-mix(in srgb, var(--teal) 10%, transparent);
+            box-shadow: 0 10px 28px color-mix(in srgb, var(--teal) 12%, transparent);
+            transition: transform .3s ease, box-shadow .3s ease;
+        }
+
+        .stat-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 16px 36px color-mix(in srgb, var(--purple) 22%, transparent);
+        }
+
+        /* dark tile so each palette color pops as the icon */
+        .stat-card .stat-icon {
+            width: 40px;
+            height: 40px;
+            border-radius: 12px;
+            background: var(--teal);
+            color: var(--turquoise);
+            display: grid;
+            place-items: center;
+            font-size: 16px;
+            flex-shrink: 0;
+        }
+
+        .stat-card .stat-icon.pink {
+            color: var(--pink);
+        }
+
+        .stat-card .stat-icon.yellow {
+            color: var(--yellow);
+        }
+
+        .stat-card h4 {
+            color: var(--teal);
+            font-weight: 800;
+            font-size: 21px;
+            line-height: 1;
+            margin: 0 0 4px;
+        }
+
+        .stat-card span {
+            font-size: 12.5px;
+            line-height: 1.3;
+            display: block;
+        }
+
+        /* ---------- RIGHT: big image ---------- */
+        .about-right {
+            position: relative;
+        }
+
+        .about-right::before {
+            content: "";
+            position: absolute;
+            top: -16px;
+            right: -16px;
+            width: 90px;
+            height: 150px;
+            border: 2px solid var(--purple);
+            border-radius: 22px;
+            opacity: .3;
+        }
+
+        .about-right img {
+            position: relative;
+            width: 100%;
+            height: auto;
+            object-fit: cover;
+            border-radius: 26px;
+            box-shadow: 0 24px 56px color-mix(in srgb, var(--teal) 25%, transparent);
+            display: block;
+        }
+
+        /* ---------- RESPONSIVE: ABOUT ---------- */
+
+        /* Below 1400px: left + middle sit side by side (from 992px), big image goes below */
+        @media (max-width: 1399.98px) {
+            .about {
+                padding: 70px 0;
+            }
+
+            .about-right {
+                max-width: 640px;
+                margin: 0 auto;
+            }
+
+            .about-right img {
+                aspect-ratio: 16 / 10;
+            }
+
+            .about-right::before {
+                display: none;
+            }
+        }
+
+        /* Tablet + mobile: everything stacks, centered blocks */
+        @media (max-width: 991.98px) {
+            .about {
+                padding: 60px 0;
+            }
+
+            .about-left {
+                max-width: 560px;
+                margin: 0 auto;
+            }
+        }
+
+        @media (max-width: 575.98px) {
+            .about {
+                padding: 50px 0;
+            }
+
+            .about-left {
+                flex-direction: column;
+            }
+
+            .about-left .about-img-left {
+                flex: none;
+                max-width: 80%;
+            }
+
+            .stat-list {
+                width: 100%;
+            }
+
+            .about .about-text {
+                font-size: 15px;
+            }
+
+            .about-right img {
+                aspect-ratio: 4 / 3;
+                border-radius: 20px;
+            }
+
+            .stat-card:hover {
+                transform: none;
+            }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            .stat-card {
+                transition: none;
+            }
+        }
+    </style>
+
+
+    <!-- ================= 2) HTML: ABOUT ================= -->
+    <section class="about" id="about">
+        <div class="container-xxl">
+            <div class="row align-items-center g-4 g-xxl-5">
+
+                <!-- Left: image + stat cards -->
+                <div class="col-12 col-lg-6 col-xxl-5">
+                    <div class="about-left">
+                        <img src="./assets/img/about-1.png" alt="GRG Digital logo" class="about-img-left">
+
+                        <div class="stat-list">
+                            <div class="stat-card">
+                                <div class="stat-icon"><i class="fa-solid fa-users"></i></div>
+                                <div>
+                                    <h4>50+</h4>
+                                    <span>Happy Clients</span>
+                                </div>
+                            </div>
+
+                            <div class="stat-card">
+                                <div class="stat-icon pink"><i class="fa-solid fa-circle-check"></i></div>
+                                <div>
+                                    <h4>100+</h4>
+                                    <span>Projects Delivered</span>
+                                </div>
+                            </div>
+
+                            <div class="stat-card">
+                                <div class="stat-icon yellow"><i class="fa-solid fa-star"></i></div>
+                                <div>
+                                    <h4>5+</h4>
+                                    <span>Years Experience</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Middle: content -->
+                <div class="col-12 col-lg-6 col-xxl-3">
+                    <span class="sec-tag">About GRG Digital</span>
+                    <h2>Building Stronger Brands Digitally</h2>
+                    <p class="about-text">We are a passionate digital agency focused on helping businesses grow through
+                        innovative technology, creative design and result-driven marketing.</p>
+                    <a href="about.html" class="btn btn-main">Learn More <i
+                            class="fa-solid fa-arrow-right ms-2"></i></a>
+                </div>
+
+                <!-- Right: big image -->
+                <div class="col-12 col-xxl-4">
+                    <div class="about-right">
+                        <img src="./assets/img/about-2.png" alt="GRG Digital office">
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <!-- ================= 1) STYLE: FOOTER ================= -->
+    <style>
+        /* ---------- FOOTER ---------- */
+        .site-footer {
+            background: var(--teal);
+            color: color-mix(in srgb, var(--white) 72%, transparent);
+            padding: 80px 0 0;
+        }
+
+        .footer-logo {
+            height: 46px;
+            width: auto;
+            margin-bottom: 20px;
+        }
+
+        .footer-about {
+            font-size: 14.5px;
+            line-height: 1.75;
+            max-width: 320px;
+            margin-bottom: 24px;
+        }
+
+        .footer-social {
+            display: flex;
+            gap: 10px;
+            padding: 0;
+            margin: 0;
+            list-style: none;
+        }
+
+        .footer-social a {
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            background: color-mix(in srgb, var(--white) 10%, transparent);
+            color: var(--white);
+            display: grid;
+            place-items: center;
+            font-size: 15px;
+            text-decoration: none;
+            transition: background .25s ease, transform .25s ease;
+        }
+
+        .footer-social a:hover {
+            background: var(--pink);
+            transform: translateY(-3px);
+        }
+
+        .site-footer h5 {
+            color: var(--white);
+            font-size: 17px;
+            font-weight: 700;
+            margin-bottom: 22px;
+        }
+
+        .footer-links {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+
+        .footer-links li {
+            margin-bottom: 12px;
+        }
+
+        .footer-links a {
+            color: color-mix(in srgb, var(--white) 72%, transparent);
+            font-size: 14.5px;
+            text-decoration: none;
+            transition: color .2s ease, padding-left .2s ease;
+        }
+
+        .footer-links a:hover {
+            color: var(--yellow);
+            padding-left: 6px;
+        }
+
+        .footer-contact {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+
+        .footer-contact li {
+            display: flex;
+            gap: 14px;
+            margin-bottom: 16px;
+            font-size: 14.5px;
+            line-height: 1.6;
+        }
+
+        /* long email / address never push the page sideways */
+        .footer-contact li>span,
+        .footer-contact li>a {
+            min-width: 0;
+            overflow-wrap: anywhere;
+            align-self: center;
+        }
+
+        .footer-contact i {
+            width: 38px;
+            height: 38px;
+            border-radius: 10px;
+            background: color-mix(in srgb, var(--white) 10%, transparent);
+            color: var(--turquoise);
+            display: grid;
+            place-items: center;
+            font-size: 14px;
+            flex-shrink: 0;
+        }
+
+        .footer-contact a {
+            color: inherit;
+            text-decoration: none;
+        }
+
+        .footer-contact a:hover {
+            color: var(--yellow);
+        }
+
+        .footer-bottom {
+            margin-top: 60px;
+            padding: 22px 0;
+            border-top: 1px solid color-mix(in srgb, var(--white) 14%, transparent);
+            font-size: 14px;
+        }
+
+        .footer-bottom a {
+            color: color-mix(in srgb, var(--white) 72%, transparent);
+            text-decoration: none;
+            margin-left: 20px;
+        }
+
+        .footer-bottom a:hover {
+            color: var(--yellow);
+        }
+
+        /* ---------- RESPONSIVE: FOOTER ---------- */
+        @media (max-width: 991.98px) {
+            .site-footer {
+                padding-top: 60px;
+            }
+
+            .footer-about {
+                max-width: 100%;
+            }
+        }
+
+        @media (max-width: 767.98px) {
+            .site-footer {
+                padding-top: 50px;
+            }
+
+            .site-footer h5 {
+                margin-bottom: 16px;
+            }
+
+            .footer-bottom {
+                margin-top: 40px;
+                text-align: center;
+            }
+
+            .footer-bottom a {
+                margin: 0 10px;
+            }
+        }
+    </style>
+
+
+    <!-- ================= 2) HTML: FOOTER ================= -->
+    <footer class="site-footer">
+        <div class="container">
+            <div class="row g-4 g-lg-5">
+
+                <!-- Logo + about -->
+                <div class="col-12 col-lg-4 col-md-6">
+                    <a href="index.html">
+                        <img src="./assets/logo.jpg" alt="GRG Digital logo" class="footer-logo">
+                    </a>
+                    <p class="footer-about">We craft modern websites, powerful marketing strategies and smart digital
+                        solutions to help your business grow.</p>
+                    <ul class="footer-social">
+                        <li><a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a></li>
+                        <li><a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a></li>
+                        <li><a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a></li>
+                        <li><a href="#" aria-label="X"><i class="fa-brands fa-x-twitter"></i></a></li>
+                    </ul>
+                </div>
+
+                <!-- Quick links -->
+                <div class="col-lg-2 col-md-6 col-6">
+                    <h5>Quick Links</h5>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="our-work.html">Our Work</a></li>
+                        <li><a href="blog.html">Blog</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+
+                <!-- Services -->
+                <div class="col-lg-2 col-md-6 col-6">
+                    <h5>Services</h5>
+                    <ul class="footer-links">
+                        <li><a href="web-design.html">Web Design</a></li>
+                        <li><a href="digital-marketing.html">Digital Marketing</a></li>
+                        <li><a href="seo.html">SEO</a></li>
+                        <li><a href="branding.html">Branding</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contact -->
+                <div class="col-12 col-lg-4 col-md-6">
+                    <h5>Contact Us</h5>
+                    <ul class="footer-contact">
+                        <li><i class="fa-solid fa-location-dot"></i> <span>Your office address, City, Country</span>
+                        </li>
+                        <li><i class="fa-solid fa-phone"></i> <a href="tel:+910000000000">+91 00000 00000</a></li>
+                        <li><i class="fa-solid fa-envelope"></i> <a
+                                href="mailto:info@grgdigital.com">info@grgdigital.com</a></li>
+                    </ul>
+                </div>
+
+            </div>
+
+            <!-- Bottom bar -->
+            <div class="footer-bottom d-flex flex-column flex-md-row justify-content-between align-items-center gap-2">
+                <span>&copy; <span id="year">2026</span> GRG Digital. All rights reserved.</span>
+                <div>
+                    <a href="privacy-policy.html">Privacy Policy</a>
+                    <a href="terms.html">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+
+
+
+
+
+
+
+
+    <!-- ================= SCRIPTS ================= -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        $(function () {
+            var $header = $('#siteHeader');
+            var $nav = $('#mainNav');
+            var $drop = $('#servicesDrop');
+
+            /* Footer year */
+            $('#year').text(new Date().getFullYear());
+
+            /* Transparent at top, warm white + sticky on scroll */
+            function checkScroll() {
+                var solid = $(window).scrollTop() > 50 || $nav.hasClass('show');
+                $header.toggleClass('scrolled', solid);
+            }
+            $(window).on('scroll', checkScroll);
+            checkScroll();
+
+            /* Keep header solid while the mobile menu is open */
+            $nav.on('show.bs.collapse', function () { $header.addClass('scrolled'); });
+            $nav.on('hidden.bs.collapse', checkScroll);
+
+            /* Services dropdown: hover on laptop, tap on mobile */
+            function isDesktop() { return window.innerWidth >= 992; }
+
+            function openDrop() { $drop.addClass('open').find('.dropdown-menu').addClass('show'); }
+            function closeDrop() { $drop.removeClass('open').find('.dropdown-menu').removeClass('show'); }
+
+            $drop.on('mouseenter', function () { if (isDesktop()) openDrop(); });
+            $drop.on('mouseleave', function () { if (isDesktop()) closeDrop(); });
+
+            $drop.children('.dropdown-toggle').on('click', function (e) {
+                if (!isDesktop()) {
+                    e.preventDefault();
+                    $drop.hasClass('open') ? closeDrop() : openDrop();
+                }
+            });
+
+            /* Reset dropdown + menu when screen size changes (rotate phone / resize window) */
+            $(window).on('resize', function () {
+                closeDrop();
+                if (isDesktop()) { $nav.removeClass('show'); checkScroll(); }
+            });
+        });
+    </script>
+</body>
+
+</html>
